@@ -1,0 +1,365 @@
+fileFormatVersion: 2
+guid: 0a5a9bdfa52bcb2459965d6e5b4c1635
+ModelImporter:
+  serializedVersion: 24200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: Red Dragon(Clone)
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.0000000814605, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_0
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_1
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_2
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_3
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_4
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_5
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: none_0.001
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Dragon_locator
+      parentName: Red Dragon(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Body
+      parentName: Dragon_locator
+      position: {x: -0, y: 12.5977, z: -0.880267}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hip
+      parentName: Dragon_locator
+      position: {x: -0, y: 12.9426, z: -1.08354}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_wing
+      parentName: Dragon_locator
+      position: {x: -1.50856, y: 15.7766, z: -2.78271}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_wing
+      parentName: Dragon_locator
+      position: {x: 1.50856, y: 15.7766, z: -2.78271}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hip_locator
+      parentName: Dragon_locator
+      position: {x: 0.04784899, y: 17.773651, z: -0.45513383}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Body_locator
+      parentName: Hip_locator
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_arm1
+      parentName: Body_locator
+      position: {x: -3.852549, y: 2.527, z: 0.2389691}
+      rotation: {x: -0, y: -0.07845205, z: -0.4664649, w: 0.88105386}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_arm2
+      parentName: L_arm1
+      position: {x: -1.89601, y: -3.055202, z: 0.5138369}
+      rotation: {x: 0.19251107, y: -0.16508152, z: -0.21213704, w: 0.94376135}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_hand
+      parentName: L_arm2
+      position: {x: -0.06613016, y: -2.913308, z: 2.207077}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_arm1
+      parentName: Body_locator
+      position: {x: 3.682711, y: 2.527, z: 0.2389691}
+      rotation: {x: -0, y: 0.077127405, z: 0.45858884, w: 0.8852953}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_arm2
+      parentName: R_arm1
+      position: {x: 1.97015, y: -3.055202, z: 0.5138369}
+      rotation: {x: 0.19108647, y: 0.17042315, z: 0.21923035, w: 0.94147754}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_hand
+      parentName: R_arm2
+      position: {x: 0.06613016, y: -2.913308, z: 2.207077}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Body_J0
+      parentName: Body_locator
+      position: {x: -0.04784899, y: -0.009350777, z: -0.4251347}
+      rotation: {x: -0, y: -0.70710665, z: 0, w: 0.7071069}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck_J1
+      parentName: Body_J0
+      position: {x: 0.06258184, y: 4.23339, z: 0.0000000196455}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck_J2
+      parentName: Neck_J1
+      position: {x: -0.1871411, y: 2.21006, z: 0.00000292678}
+      rotation: {x: -6.123245e-17, y: 1, z: 6.123245e-17, w: 0.00000174443}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Neck_Jend
+      parentName: Neck_J2
+      position: {x: 0.3968829, y: 2.744801, z: 0.00000272545}
+      rotation: {x: 0, y: -0.70710564, z: -0, w: 0.7071079}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Face
+      parentName: Neck_Jend
+      position: {x: -0.000001, y: -0.0110302, z: 0.01964891}
+      rotation: {x: 0, y: 1.13687e-13, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Jaw
+      parentName: Face
+      position: {x: -0.000001, y: 0.4951401, z: 0.6038328}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Wing_L_J1
+      parentName: Body_J0
+      position: {x: -1.673065, y: 3.14766, z: 1.277766}
+      rotation: {x: -8.1576976e-17, y: 0.9033509, z: 8.1576976e-17, w: 0.42890224}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Wing_L_J2
+      parentName: Wing_L_J1
+      position: {x: -2.077625, y: -0.8625813, z: -4.48627}
+      rotation: {x: 0, y: -0.56333184, z: -0, w: 0.82623076}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Wing_L_J3
+      parentName: Wing_L_J2
+      position: {x: -2.73961, y: 2.338467, z: -0.1454051}
+      rotation: {x: -6.1265304e-17, y: 0.9999999, z: 6.1265304e-17, w: 0.00053854304}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: Wing_L_J4
+      parentName: Wing_L_J3
+      position: {x: 3.46874, y: -3.744827, z: 0.4224205}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Wing_R_J1
+      parentName: Body_J0
+      position: {x: -1.673051, y: 3.14767, z: -1.277766}
+      rotation: {x: -8.4151353e-17, y: 0.85396457, z: 8.4151353e-17, w: 0.52033126}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Wing_R_J2
+      parentName: Wing_R_J1
+      position: {x: 4.942654, y: -0.8625898, z: 0.1159904}
+      rotation: {x: -6.9611676e-17, y: 0.9890125, z: 6.9611676e-17, w: 0.14783238}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Wing_R_J3
+      parentName: Wing_R_J2
+      position: {x: -2.541552, y: 2.338468, z: 1.032992}
+      rotation: {x: -4.667279e-17, y: 0.9767241, z: 4.667279e-17, w: -0.2144996}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Wing_R_J4
+      parentName: Wing_R_J3
+      position: {x: 3.493437, y: -3.744818, z: -0.08005333}
+      rotation: {x: 0, y: -0.000000074506, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_leg1
+      parentName: Hip_locator
+      position: {x: -1.418299, y: -4.6815, z: -0.09197}
+      rotation: {x: 0.33231485, y: -0.016615735, z: 0.034763988, w: 0.94238114}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_leg2
+      parentName: L_leg1
+      position: {x: -0.5329599, y: -2.93009, z: 3.694193}
+      rotation: {x: -0.74245316, y: 0.114749394, z: 0.031163814, w: 0.65926075}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_foot
+      parentName: L_leg2
+      position: {x: -0.28689, y: -0.6322899, z: -4.50675}
+      rotation: {x: 0.48509866, y: -0.06101673, z: -0.07808325, w: 0.8688264}
+      scale: {x: 1, y: 1, z: 1}
+    - name: L_footclaw
+      parentName: L_foot
+      position: {x: 0.28602, y: -3.894095, z: 2.41399}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: _s1_
+      parentName: L_footclaw
+      position: {x: -0.2120199, y: -0.4137833, z: -0.3579131}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_leg1
+      parentName: Hip_locator
+      position: {x: 1.322601, y: -4.6815, z: -0.09197}
+      rotation: {x: 0.33309162, y: 0.016654575, z: -0.030244218, w: 0.9422621}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_leg2
+      parentName: R_leg1
+      position: {x: 0.4825599, y: -2.93009, z: 3.701113}
+      rotation: {x: -0.74169445, y: -0.114588276, z: -0.044004627, w: 0.6594108}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_foot
+      parentName: R_leg2
+      position: {x: 0.3647499, y: -0.63238, z: -4.50111}
+      rotation: {x: 0.4834249, y: 0.05990044, z: 0.087223046, w: 0.8689675}
+      scale: {x: 1, y: 1, z: 1}
+    - name: R_footclaw
+      parentName: R_foot
+      position: {x: -0.28613, y: -3.900108, z: 2.40425}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: _s2_
+      parentName: R_footclaw
+      position: {x: -0.25532, y: 0.05663902, z: 0.4663099}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hip_J0
+      parentName: Hip_locator
+      position: {x: -0.04784899, y: 0.3355894, z: -0.6284051}
+      rotation: {x: -0, y: -0.70710665, z: 0, w: 0.7071069}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hip_J1
+      parentName: Hip_J0
+      position: {x: 0.7832223, y: -5.07035, z: 0.000000245866}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Tail_J1
+      parentName: Hip_J1
+      position: {x: -2.679457, y: -0.8244538, z: -0.000000710876}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Tail_J2
+      parentName: Tail_J1
+      position: {x: -4.781819, y: -0.04122066, z: -0.00000246404}
+      rotation: {x: -6.123236e-17, y: 1, z: 6.123236e-17, w: 0.0000003139165}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Tail_J3
+      parentName: Tail_J2
+      position: {x: 4.575707, y: -0.2061133, z: -0.00000295549}
+      rotation: {x: -0, y: -0.70710665, z: 0, w: 0.7071069}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Tail_J4
+      parentName: Tail_J3
+      position: {x: 0.000000686401, y: 0.06632042, z: -4.538601}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: Dragon_locator
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
